@@ -1,0 +1,6 @@
+@EcoPoints_version2_HostAddress = http://localhost:5160
+
+GET {{EcoPoints_version2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
